@@ -1,0 +1,11 @@
+D:\24520579\Lap_Trinh_Truc_Quan\TuHocCS\24520579_BTLT01\ChatGPT\bin\Debug\ChatGPT.exe.config
+D:\24520579\Lap_Trinh_Truc_Quan\TuHocCS\24520579_BTLT01\ChatGPT\bin\Debug\ChatGPT.exe
+D:\24520579\Lap_Trinh_Truc_Quan\TuHocCS\24520579_BTLT01\ChatGPT\bin\Debug\ChatGPT.pdb
+D:\24520579\Lap_Trinh_Truc_Quan\TuHocCS\24520579_BTLT01\ChatGPT\obj\Debug\ChatGPT.csproj.AssemblyReference.cache
+D:\24520579\Lap_Trinh_Truc_Quan\TuHocCS\24520579_BTLT01\ChatGPT\obj\Debug\ChatGPT.Form1.resources
+D:\24520579\Lap_Trinh_Truc_Quan\TuHocCS\24520579_BTLT01\ChatGPT\obj\Debug\ChatGPT.Properties.Resources.resources
+D:\24520579\Lap_Trinh_Truc_Quan\TuHocCS\24520579_BTLT01\ChatGPT\obj\Debug\ChatGPT.csproj.GenerateResource.cache
+D:\24520579\Lap_Trinh_Truc_Quan\TuHocCS\24520579_BTLT01\ChatGPT\obj\Debug\ChatGPT.csproj.CoreCompileInputs.cache
+D:\24520579\Lap_Trinh_Truc_Quan\TuHocCS\24520579_BTLT01\ChatGPT\obj\Debug\ChatGPT.exe
+D:\24520579\Lap_Trinh_Truc_Quan\TuHocCS\24520579_BTLT01\ChatGPT\obj\Debug\ChatGPT.pdb
+D:\24520579\Lap_Trinh_Truc_Quan\TuHocCS\24520579_BTLT01\ChatGPT\obj\Debug\ChatGPT.exe.config

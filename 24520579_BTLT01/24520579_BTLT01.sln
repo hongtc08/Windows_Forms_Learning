@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatGPT", "ChatGPT\ChatGPT.csproj", "{9DE5484F-AD23-4AF7-90F6-7ED4315B6FCA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9DE5484F-AD23-4AF7-90F6-7ED4315B6FCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9DE5484F-AD23-4AF7-90F6-7ED4315B6FCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9DE5484F-AD23-4AF7-90F6-7ED4315B6FCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9DE5484F-AD23-4AF7-90F6-7ED4315B6FCA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D52BEAB2-D289-4069-9840-516B2397C473}
+	EndGlobalSection
+EndGlobal
